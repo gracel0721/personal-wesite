@@ -11,8 +11,8 @@ content_blocks:
     content_html: >-
       <p>I've always enjoyed figuring out how things work, and I'm passionate
       about finding the stories and insights hidden in raw data and building
-      tools that solve interesting problems. In my spare time, I'm also building
-      LLM-powered workflows and RAG pipelines to explore the intersection of AI
+      tools that solve interesting problems. In my spare time, I'm also learning
+      ML/AI engineering concepts to explore the intersection of AI
       and data.</p>
   - _bookshop_name: content
     content_html: >-
